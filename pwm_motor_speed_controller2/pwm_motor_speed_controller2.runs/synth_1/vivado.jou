@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Wed Jul 15 12:44:17 2026
+# Process ID: 3256
+# Current directory: C:/Users/HP/pwm_motor_speed_controller2/pwm_motor_speed_controller2.runs/synth_1
+# Command line: vivado.exe -log debounce.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source debounce.tcl
+# Log file: C:/Users/HP/pwm_motor_speed_controller2/pwm_motor_speed_controller2.runs/synth_1/debounce.vds
+# Journal file: C:/Users/HP/pwm_motor_speed_controller2/pwm_motor_speed_controller2.runs/synth_1\vivado.jou
+# Running On: DESKTOP-5NROTNK, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 6, Host memory: 8247 MB
+#-----------------------------------------------------------
+source debounce.tcl -notrace

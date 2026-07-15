@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/pwm_motor_speed_controller2/pwm_motor_speed_controller2.srcs/sources_1/new/debounce.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debounce
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/pwm_motor_speed_controller2/pwm_motor_speed_controller2.srcs/sim_1/new/debounce_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debounce_tb
